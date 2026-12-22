@@ -1,4 +1,4 @@
-# assets-dgm-data
+# asset-dgm-data
 
 The DGM record and each wave's read, as one pipeline publishes them.
 
